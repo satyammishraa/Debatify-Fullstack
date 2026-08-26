@@ -7,4 +7,4 @@ It contains references to both the frontend and backend source code, along with 
 - 👉 **Backend Repository:** [Debatify-Backend](https://github.com/satyammishraa/debatify-backend)  
 
 ### Live Demo
-- 🌐 [Click here to view Debatify](https://ddebatify.vercel.app/)
+- 🌐 [Click here to view Debatify](https://debatifyfrontend-git-main-satyammishraas-projects.vercel.app/)
